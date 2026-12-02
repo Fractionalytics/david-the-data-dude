@@ -1,0 +1,27 @@
+level,piece,dollars,share_of_rise_pct,basis
+1 by coverage,liability,159.9,44.8,NAIC premium per insured car
+1 by coverage,collision,108.2,30.3,NAIC premium per insured car
+1 by coverage,comprehensive,88.5,24.8,NAIC premium per insured car
+2 where it went,liability: losses,146.2,41.0,NAIC premium x NAIC share of premium
+2 where it went,liability: other_costs,21.8,6.1,NAIC premium x NAIC share of premium
+2 where it went,liability: underwriting_profit,-8.1,-2.3,NAIC premium x NAIC share of premium
+2 where it went,physical_damage: losses,106.0,29.7,NAIC premium x NAIC share of premium
+2 where it went,physical_damage: other_costs,37.7,10.6,NAIC premium x NAIC share of premium
+2 where it went,physical_damage: underwriting_profit,53.0,14.9,NAIC premium x NAIC share of premium
+3 claims,injuries to other people,86.6,24.3,NAIC liability claims x ISO injury share (assumption)
+3 claims,damage to cars (others' and your own),165.6,46.4,NAIC claims less the injury estimate
+4 car damage,repair bills got bigger,90.6,25.4,car-damage claims x 55% (CCC repair and write-off figures; assumption)
+5 repair bills,parts,37.6,10.5,repair-bill rise x CCC share of the rise in repair cost (assumption)
+5 repair bills,"labor (body, mechanical, frame)",24.5,6.9,repair-bill rise x CCC share of the rise in repair cost (assumption)
+5 repair bills,paint labor,8.9,2.5,repair-bill rise x CCC share of the rise in repair cost (assumption)
+5 repair bills,"miscellaneous (scans, calibrations, sublet work; not defined by CCC)",8.8,2.5,repair-bill rise x CCC share of the rise in repair cost (assumption)
+5 repair bills,paint supplies,6.6,1.9,repair-bill rise x CCC share of the rise in repair cost (assumption)
+5 repair bills,sales tax,4.3,1.2,repair-bill rise x CCC share of the rise in repair cost (assumption)
+4 car damage,written-off cars were worth more,65.7,18.4,car-damage claims x 40% (CCC repair and write-off figures; assumption)
+4 car damage,more cars were written off,9.3,2.6,car-damage claims x 6% (CCC repair and write-off figures; assumption)
+6 above inflation,liability: losses,48.3,13.5,NAIC change less the 2019 amount x CPI rise
+6 above inflation,liability: other_costs,-30.9,-8.7,NAIC change less the 2019 amount x CPI rise
+6 above inflation,liability: underwriting_profit,-5.9,-1.6,NAIC change less the 2019 amount x CPI rise
+6 above inflation,physical_damage: losses,46.0,12.9,NAIC change less the 2019 amount x CPI rise
+6 above inflation,physical_damage: other_costs,7.6,2.1,NAIC change less the 2019 amount x CPI rise
+6 above inflation,physical_damage: underwriting_profit,47.4,13.3,NAIC change less the 2019 amount x CPI rise

@@ -1,0 +1,27 @@
+year,coverage,premium_per_insured_car,premium_source,losses_pct,other_costs_pct,underwriting_profit_pct,losses_usd,other_costs_usd,underwriting_profit_usd,profit_incl_investment_after_tax_pct
+2015,total,896.66,Triple-I page citing NAIC (secondary),68.3,36.8,-5.1,612.42,329.97,-45.73,-0.4
+2016,total,945.22,Triple-I page citing NAIC (secondary),72.0,35.8,-7.8,680.56,338.39,-73.73,-2.5
+2017,total,1008.53,NAIC 2021 ADB supplement,68.9,34.2,-3.1,694.88,344.92,-31.26,0.7
+2017,liability,613.56,NAIC 2021 ADB supplement,70.7,35.8,-6.5,433.79,219.65,-39.88,-0.2
+2017,physical_damage,394.98,NAIC 2021 ADB supplement,66.1,32.0,1.9,261.08,126.39,7.5,2.0
+2018,total,1058.1,NAIC 2022 ADB supplement,64.5,33.7,1.8,682.47,356.58,19.05,4.6
+2018,liability,645.15,NAIC 2022 ADB supplement,66.5,35.2,-1.7,429.02,227.09,-10.97,3.1
+2018,physical_damage,412.95,NAIC 2022 ADB supplement,61.5,31.3,7.2,253.96,129.25,29.73,6.7
+2019,total,1075.08,NAIC 2022/2023 ADB report,64.7,33.8,1.5,695.58,363.38,16.13,4.3
+2019,liability,653.41,NAIC 2022/2023 ADB report,66.0,35.5,-1.5,431.25,231.96,-9.8,3.3
+2019,physical_damage,421.66,NAIC 2022/2023 ADB report,62.7,31.4,5.9,264.38,132.4,24.88,5.7
+2020,total,1047.75,NAIC 2024 ADB supplement,56.1,36.3,7.6,587.79,380.33,79.63,8.6
+2020,liability,631.28,NAIC 2024 ADB supplement,56.9,37.8,5.3,359.2,238.62,33.46,8.1
+2020,physical_damage,416.47,NAIC 2024 ADB supplement,54.9,34.0,11.1,228.64,141.6,46.23,9.5
+2021,total,1060.83,NAIC 2024 ADB supplement,68.0,33.5,-1.5,721.36,355.38,-15.91,1.6
+2021,liability,631.73,NAIC 2024 ADB supplement,65.6,34.4,0.0,414.41,217.31,0.0,4.0
+2021,physical_damage,429.11,NAIC 2024 ADB supplement,71.4,32.2,-3.6,306.38,138.17,-15.45,-1.9
+2022,total,1124.61,NAIC 2024 ADB supplement,80.1,32.0,-12.1,900.81,359.88,-136.08,-6.8
+2022,liability,660.94,NAIC 2024 ADB supplement,78.4,33.1,-11.5,518.17,218.77,-76.01,-4.9
+2022,physical_damage,463.67,NAIC 2024 ADB supplement,82.5,30.4,-12.9,382.53,140.96,-59.81,-9.3
+2023,total,1281.61,NAIC 2024 ADB supplement,75.4,30.2,-5.6,966.33,387.05,-71.77,-0.7
+2023,liability,736.43,NAIC 2024 ADB supplement,75.8,31.5,-7.3,558.22,231.98,-53.76,-0.1
+2023,physical_damage,545.18,NAIC 2024 ADB supplement,74.9,28.5,-3.4,408.34,155.38,-18.54,-1.6
+2024,total,1431.63,NAIC 2024 ADB supplement,66.1,29.6,4.3,946.31,423.76,61.56,8.0
+2024,liability,813.27,NAIC 2024 ADB supplement,71.0,31.2,-2.2,577.42,253.74,-17.89,5.4
+2024,physical_damage,618.36,NAIC 2024 ADB supplement,59.9,27.5,12.6,370.4,170.05,77.91,11.3
