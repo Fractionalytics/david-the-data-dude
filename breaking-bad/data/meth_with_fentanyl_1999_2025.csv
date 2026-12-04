@@ -1,0 +1,28 @@
+year,with_fentanyl_type,source,provisional
+1999,11,CDC WONDER export,False
+2000,7,NIDA table (WONDER hides counts under 10),False
+2001,6,NIDA table (WONDER hides counts under 10),False
+2002,19,CDC WONDER export,False
+2003,28,CDC WONDER export,False
+2004,29,CDC WONDER export,False
+2005,33,CDC WONDER export,False
+2006,37,CDC WONDER export,False
+2007,35,CDC WONDER export,False
+2008,47,CDC WONDER export,False
+2009,69,CDC WONDER export,False
+2010,73,CDC WONDER export,False
+2011,93,CDC WONDER export,False
+2012,91,CDC WONDER export,False
+2013,142,CDC WONDER export,False
+2014,276,CDC WONDER export,False
+2015,494,CDC WONDER export,False
+2016,1042,CDC WONDER export,False
+2017,2546,CDC WONDER export,False
+2018,3613,CDC WONDER export,False
+2019,5564,CDC WONDER export,False
+2020,11717,CDC WONDER export,False
+2021,18986,CDC WONDER export,False
+2022,21493,CDC WONDER export,False
+2023,23065,CDC WONDER export,False
+2024,16367,CDC WONDER export,False
+2025,13751,CDC WONDER export,True
