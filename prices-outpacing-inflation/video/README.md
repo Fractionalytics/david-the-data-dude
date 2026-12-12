@@ -33,15 +33,15 @@ Titles and list rows are the Sheet's words. Series, axis and data labels are Cla
 | 1, 2 | `LineChart`: BLS beef and veal index, monthly, 2019 average = 0% | `beef_long_run.csv` |
 | 4 | `Bars`: pounds of beef eaten per person, 2019-2025 | `beef_annual.csv` (USDA ERS) |
 | 6, 7, 10 | `LineChart`: beef, chicken, pork and all prices, to early 2020, to the end of 2022, to October 2026 | `beef_long_run.csv` |
-| 12, 13 | `DotGrid`: 622 dots, one per 1,000 farms with beef cows; then the average herd, 47 | 2022 Census of Agriculture, via USDA ERS (search results, 2026-12-08) |
+| 12, 13 | `DotGrid`: 622 dots, one per 1,000 farms with beef cows; then the average herd, 47 | 2022 Census of Agriculture, Table 16: 622,162 farms, 29,214,479 beef cows, 47.0 per farm (verified 2026-12-10; `data/raw/census-2022/`) |
 | 16, 17, 18 | `Decision`: sell now, or hold for about three years | no data; path labels are from the Sheet's Video column |
 | 20, 21, 22, 24 | `List`: the three questions | Sheet |
 | 25, 26, 27 | `LineChart`: BLS hay price index, 3-month average, 2019 average = 0% | `hay_prices.csv` |
 | 28, 29 | `LineChart`: the beef index to its November 2021 peak, then down 5% to December 2022 | `beef_long_run.csv` |
-| 30, 31 | `LineChart`: all cattle on January 1, 2015-2026; then shading by the share of the six Plains cattle states in severe drought | `beef_annual.csv` (USDA NASS, US Drought Monitor) |
+| 30, 31 | `LineChart`: beef cows on January 1, 2015-2026; then shading by the share of the six Plains cattle states in severe drought | `beef_annual.csv` (USDA NASS, US Drought Monitor) |
 | 32 | `HBars`: time from keeping a female to more meat | USDA ERS sector pages; arithmetic in `docs/beef.md` |
 | 34, 35 | `MonthBars`: cattle imported from Mexico each month, to 2024, then to September 2026 | `usda-cattle-trade/cattle-monthly.csv` |
-| 37, 38, 39, 40, 42 | `LineChart`: all cattle on January 1, 1980-2026; turning points; a dotted guess to 2028 | `beef_annual.csv` |
+| 37, 38, 39, 40, 42 | `LineChart`: beef cows on January 1, 1980-2026; turning points; a dotted guess to 2028 | `beef_annual.csv` |
 
 Things in the clips that are Claude's choices, for David to confirm or change:
 - Cards 1-3 and 28-29 use the BLS beef index (option A of `charts/exploratory/12-beef-price-three-options.png`), so the beef line is the same one in every price chart and the 2022 dip is visible. Its label is the change from the 2019 average (▲68%), which differs from the +64.3% measured from December 2019.

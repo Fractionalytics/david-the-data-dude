@@ -2,10 +2,10 @@
 
 US beef prices were 68% above their 2019 average in October 2026. Prices overall were 32% above. People are eating about as much beef as before, so this folder holds the data on the supply side: a shrinking cattle herd, a drought, a three-year wait for more cattle, and a closed border.
 
-This folder is the behind-the-scenes companion to David the Data Dude's Instagram Reel.
+This folder is the behind-the-scenes companion to David the Data Dude's [Instagram Reel](https://www.instagram.com/reel/Dg0na-Jy02H/).
 
 <p align="center">
-  <b>Reel and cover image: Coming Soon</b>
+  <a href="https://www.instagram.com/reel/Dg0na-Jy02H/"><img src="cover.jpg" alt="Beef Reel cover" width="300"></a>
 </p>
 
 Beef is the first of three price stories in this project. Cigarettes and margarine are still to come.
@@ -23,7 +23,7 @@ Beef is the first of three price stories in this project. Cigarettes and margari
 
 **People didn't eat more.** Beef per person (retail weight, USDA): 57.8 lb in 2019, 59.2 lb in 2025. It stayed between 57.7 and 59.2 lb in every year between.
 
-**The herd shrank.** All cattle and calves on January 1 (USDA): 94.7 million in 2019, 86.2 million in 2026.
+**The herd shrank.** Beef cows on January 1 (USDA): 31.6 million in 2019, 27.6 million in 2026. Counting all cattle and calves, beef and dairy: 94.7 million to 86.2 million.
 
 **Drought and hay.** Share of the six Plains cattle states (Texas, Oklahoma, Kansas, Nebraska, South Dakota, Montana) in severe drought or worse, averaged over each year:
 
@@ -47,13 +47,13 @@ The hog and chicken figures are sums of USDA's published stages. USDA does not p
 
 **Mexico.** Mexico sent an average of 1.19 million cattle a year from 2020 to 2024. USDA suspended imports on May 11, 2025 after New World screwworm was found in southern Mexico, and closed the border again on July 9, 2025 days after starting to reopen it. In 2025 Mexico sent 229,055 head, 82% fewer than in 2024.
 
-**The cycle.** USDA describes a cattle cycle of 8 to 12 years. In the January 1 counts since 1980, the herd peaked in 1982, 1996, 2007 and 2019 and bottomed in 1990, 2004 and 2014. The American Farm Bureau Federation wrote in February 2026: "Cattle inventory will likely not expand until at least 2028." The dotted line to 2028 in the Reel is a drawing, not a forecast.
+**The cycle.** USDA describes a cattle cycle of 8 to 12 years. In the January 1 counts of all cattle and calves since 1980, the herd peaked in 1982, 1996, 2007 and 2019 and bottomed in 1990, 2004 and 2014. The American Farm Bureau Federation wrote in February 2026: "Cattle inventory will likely not expand until at least 2028." The dotted line to 2028 in the Reel is a drawing, not a forecast.
 
 ## Definitions
 
 - **Price changes** compare a month's index with the average of the twelve months of 2019. All are BLS consumer price indexes for the US city average, not seasonally adjusted: beef and veal (CUUR0000SEFC), pork (CUUR0000SEFD), chicken (CUUR0000SEFF01), all items (CUUR0000SA0). Measured from December 2019 instead, beef is up 64.3% and all items 31.3%.
 - **Beef per person** is USDA's "disappearance": production plus imports minus exports, divided by population. It measures how much beef was available, not how much people wanted.
-- **The herd** is all cattle and calves, beef and dairy, on January 1.
+- **The herd** is beef cows (cows that have calved, kept for beef) on January 1. Calves, steers, bulls and dairy cattle are left out.
 - **Severe drought** is the US Drought Monitor's categories D2 to D4, as a share of the six states' combined area, averaged over the year's weekly maps. 2026 runs to the latest week saved.
 - **Hay** is the producer price index for hay and hayseeds (WPU0181). It is an index, not dollars per ton.
 - **Farms.** About 622,000 farms had beef cows in the 2022 Census of Agriculture, with an average herd of about 47 (USDA).

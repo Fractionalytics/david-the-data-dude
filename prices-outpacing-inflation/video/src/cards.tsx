@@ -89,11 +89,11 @@ const hay = (until: number, peakO: number, endO: number) => (
 		)} />
 );
 
-// The herd since 2015 (cards 30 and 31): all cattle on January 1, million head. Drought shading is
+// The herd since 2015 (cards 30 and 31): beef cows on January 1, million head (dairy cows left out). Drought shading is
 // the share of the six Plains cattle states in severe drought that year; darker means more.
-const recent = D.herd.filter((p) => p[0] >= 2015);
+const recent = D.beefCows.filter((p) => p[0] >= 2015);
 const herdRecent = (until: number, endO: number, drought: number) => (
-	<LineChart title="US Cattle Herd" axisTitle="Million head, January 1" y={[82, 98]} ticks={[85, 90, 95]} from={2015} to={2026} until={until} right={150}
+	<LineChart title="US Cattle Herd" axisTitle="Beef cows, million, January 1" y={[26.5, 33]} ticks={[28, 30, 32]} from={2015} to={2026} until={until} right={150}
 		xTicks={[2015, 2017, 2019, 2021, 2023, 2025].map((t) => ({t, label: `'${String(t).slice(2)}`}))}
 		series={[{color: C.blue, pts: recent, end: `${last(recent).toFixed(0)}M`, endO, dot: ramp(until, 2015, 2015.3)}]}
 		under={({X, yTop, yBot}: Scale) => (
@@ -107,12 +107,12 @@ const herdRecent = (until: number, endO: number, drought: number) => (
 );
 
 // The herd since 1980 (cards 37 to 42). Peaks and troughs are the turning points in the data.
-const TURNS: [number, boolean][] = [[1982, true], [1990, false], [1996, true], [2004, false], [2007, true], [2014, false], [2019, true]];
-const herdAt = (y: number) => D.herd.find((p) => p[0] === y)![1];
+const TURNS: [number, boolean][] = [[1982, true], [1990, false], [1996, true], [2004, false], [2006, true], [2014, false], [2019, true]];
+const herdAt = (y: number) => D.beefCows.find((p) => p[0] === y)![1];
 const herdLong = (p: {chrome?: number; until?: number; endO?: number; turns?: number[]; guess?: number}) => (
-	<LineChart title="US Herd Size" axisTitle="Million head, January 1" y={[70, 128]} ticks={[80, 90, 100, 110]} from={1980} to={2029} right={70} chrome={p.chrome ?? 1}
+	<LineChart title="US Herd Size" axisTitle="Beef cows, million, January 1" y={[21, 43]} ticks={[25, 30, 35, 40]} from={1980} to={2029} right={70} chrome={p.chrome ?? 1}
 		xTicks={[1980, 1990, 2000, 2010, 2020, 2030].map((t) => ({t, label: String(t)}))}
-		series={(p.until ?? Infinity) > 1980 ? [{color: C.blue, pts: D.herd, until: p.until, width: 7, end: `${last(D.herd).toFixed(0)}M`, endO: p.endO ?? 0, dy: -44}] : []}
+		series={(p.until ?? Infinity) > 1980 ? [{color: C.blue, pts: D.beefCows, until: p.until, width: 7, end: `${last(D.beefCows).toFixed(0)}M`, endO: p.endO ?? 0, dy: -44}] : []}
 		over={({X, Y}: Scale) => (
 			<>
 				{TURNS.map(([y, peak], i) => (
@@ -123,7 +123,7 @@ const herdLong = (p: {chrome?: number; until?: number; endO?: number; turns?: nu
 				))}
 				{(p.guess ?? 0) > 0 && (() => {
 					// A drawn guess, not data: a flattening dotted line from the latest count to 2028.
-					const a: Pt = [lastT(D.herd), last(D.herd)], b: Pt = [2028, last(D.herd) - 0.9];
+					const a: Pt = [lastT(D.beefCows), last(D.beefCows)], b: Pt = [2028, last(D.beefCows) - 0.3];
 					return (
 						<g opacity={ramp(p.guess!, 0, 0.5)}>
 							<path d={`M${X(a[0])},${Y(a[1])} Q${X(2027)},${Y(b[1])} ${X(b[0])},${Y(b[1])}`} fill="none" stroke={C.ink} strokeWidth={5} strokeDasharray="3 11" strokeLinecap="round" />
@@ -209,7 +209,7 @@ R[36] = hold(35);
 // The herd since 1980: axes (37), the line starts (38), runs to today (39), turning points (40), a guess at 2028 (42).
 R[37] = (f) => herdLong({chrome: ramp(f, 4, 22), until: 1980});
 R[38] = (f, d) => herdLong({until: 1980 + 16 * lin(f, 4, d)});
-R[39] = (f) => herdLong({until: 1996 + (lastT(D.herd) - 1996) * lin(f, 0, 120), endO: ramp(f, 118, 130)});
+R[39] = (f) => herdLong({until: 1996 + (lastT(D.beefCows) - 1996) * lin(f, 0, 120), endO: ramp(f, 118, 130)});
 R[40] = (f) => herdLong({endO: 1, turns: seq(f, TURNS.length, 10, 9, 10)});
 R[41] = hold(40);
 R[42] = (f) => herdLong({endO: 1, turns: TURNS.map(() => 1), guess: lin(f, 40, 110)});

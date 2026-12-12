@@ -63,6 +63,7 @@ out = {
     "hay": hay_pts,
     # USDA NASS: all cattle and calves on January 1, million head
     "herd": [[y, round(float(r["all_cattle"]) / 1000, 2)] for y, r in sorted(annual.items()) if r.get("all_cattle")],
+    "beefCows": [[y, round(float(r["beef_cows"]) / 1000, 2)] for y, r in sorted(annual.items()) if r.get("beef_cows")],
     # US Drought Monitor: share of the six Plains cattle states in severe drought or worse, yearly average
     "plainsDrought": [[y, round(float(r["plains6_pct_area_severe_drought"]), 1)] for y, r in sorted(annual.items())
                       if y >= 2015 and r.get("plains6_pct_area_severe_drought")],

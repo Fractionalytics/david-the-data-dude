@@ -4,8 +4,7 @@
     python projects/prices-outpacing-inflation/scripts/publish_public.py --dry-run   (list what would be copied)
 
 Copies only what is ours to share, for the beef Reel (DDD21):
-- README.md (from docs/public-README.md, written and fact-checked here). No cover yet: the Reel link and
-  cover are "Coming Soon" until the Reel is posted; then add cover.jpg here and to the README.
+- README.md (from docs/public-README.md, written and fact-checked here) and the Reel cover (cover.jpg).
 - data/: our tables built from BLS and USDA data (beef_long_run.csv, beef_annual.csv, hay_prices.csv,
   mexico_cattle_imports.csv) and USDA's monthly cattle imports (usda-cattle-trade/cattle-monthly.csv).
 - scripts/ (the pipeline behind the Reel's numbers), docs/data-challenges.md, and the Remotion source in video/.
@@ -49,6 +48,7 @@ def main() -> None:
     if not DRY and not (PUBLIC.parent / ".git").exists():
         raise SystemExit(f"{PUBLIC.parent} isn't the public repo; run this from the main checkout")
     copy(ROOT / "docs" / "public-README.md", PUBLIC / "README.md")
+    copy(ROOT / "cover.jpg", PUBLIC / "cover.jpg")
     for name in DATA:
         copy(ROOT / "data" / name, PUBLIC / "data" / name)
     for name in SCRIPTS:
