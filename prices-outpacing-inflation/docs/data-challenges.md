@@ -72,3 +72,32 @@ USDA's 2007-08 beef survey found 3.5% of cow-calf operations used any forward pr
 
 ## 22. Hay prices: an index, not dollars, and a jumpy one (2026-12-08)
 USDA's dollars-per-ton hay price sits behind an API key the project does not have, and a guessed USDA download address returned "not found". The BLS hay price index was used instead. It bounces month to month: 316 in October 2025, 426 in November, 288 in December. Yearly averages are steadier: 323 (2020), 378 (2021), 507 (2022), 439 (2023), 335 (2024), 320 (2025), 387 (2026 through October).
+
+## 23. Two "average herds" and two "12%"s (2026-12-10)
+The census average herd is 47 beef cows (622,162 farms, Table 16), but USDA's cost-and-returns survey describes an average ranch of 98 cows, because it leaves out the smallest places. And a note that beef "fell 12% by 2019" after the 2015 peak turned out to be the after-inflation figure: the sticker price (BLS beef CPI) fell 7.5% by 2017 and was only 4.7% below the peak in 2019. After the 1979 peak the sticker price never fell at all, while the after-inflation price fell 30% by 1986. Whether "beef prices came down" depends on which of the two you mean.
+
+## 24. Canada's whole-chicken price jumps 30% between months (2026-12-10)
+Statistics Canada's average retail price for whole chicken went C$8.24/kg (March 2026), C$6.49 (April), C$8.52 (May). US whole chicken moved less than 2% in the same months. Boneless breast and drumsticks are steadier, so the US-Canada comparison leans on them and reads no trend from whole chicken.
+
+## 25. Is beef at a record? Two USDA-family measures disagree (2026-12-10)
+Divide the BLS beef CPI by the all-items CPI and 2026 is the dearest beef since 1935. Take USDA ERS's Choice beef retail value and convert it to 2026 dollars, and 1973 ($10.47 a pound) was higher and 1979 ($10.20) equal to 2026 ($10.20). The CPI follows a changing mix of beef products, with more ground beef over time; ERS prices one standard Choice steer cut up the same way every year. The Economist's headline says beef "has never been pricier". On one measure that's true, on the other it's not since 1973.
+
+## 26. Two research agents read the same paper and reported opposite findings (2026-12-10)
+Iowa State's 2025 paper on packer buying power (Moschini and Smith) was summarized by one agent as "54% of the markdown comes from plant location" and by another as finding "no general spatial market power". Reading the paper settled it: location is the largest source (about 54%) of a small markdown (2.6% of the cattle price), and it is multi-plant ownership that matters little (6%). The second summary had swapped which effect was small. Any claim about a paper now gets read from the paper itself before it goes in a script.
+
+## 27. A month of inflation that was never measured, and a company that redefined its own profit (2026-12-14)
+Extending USDA's packer margin to 2026 dollars month by month hit a hole: BLS never published a CPI for October 2025, because the federal shutdown stopped data collection. We filled it with the average of September and November 2025 (324.800 and 324.122 differ by 0.2%, so the choice barely moves the October 2025 figure and the annual average not at all at the precision we report). Then Tyson's beef profit turned out to have two "fiscal 2025" numbers, both real: −$426 million adjusted in its November 2025 release, and −$275 million a year later, after Tyson stopped charging corporate overhead and amortization to its segments and recast the prior year. Older 10-Ks also show different fiscal 2019 and 2020 figures ($1,107M and $1,686M) from the later ones we use ($1,050M and $1,580M). A company's past profit isn't fixed: the year you read it from matters.
+
+## 28. "Beef-on-dairy went from 3% to 26%" mixes three different measures (2026-12-14)
+The 26% is an upper-bound estimate of feedlot placements in 2025 (University of Tennessee). The growth figure, 50,000 to 3.22 million, counts calves born (CattleFax), which is 0.15% to about 9.5% of the calf crop. CattleFax's estimate of the share of fed cattle slaughtered, the closest thing to "beef on shelves", is about 10% in 2025, and the report it appears in also says 12–15%. USDA publishes no figure at all, because it counts these cattle as beef. No source we found gives a 3% starting point.
+
+## 29. "More than 1 million ranches in 1978" doesn't match USDA's own count (2026-12-14)
+An Investigate Midwest article (Dec 9, 2026) says "more than 1 million operations raised beef cows in 1978, compared with roughly 622,000 in 2022", citing USDA. The 2022 half checks out: 622,162 farms with beef cows (2022 Census of Agriculture, Table 16). The 1978 half doesn't: the 1982 Census of Agriculture, Table 22 ("Cattle and Calves-Inventory: 1982 and 1978", US page 13), shows 954,360 farms with beef cows in 1978 and 957,698 in 1982. So the drop is about 35% (roughly 1 in 3), not "4 in 10". The first two links to that table were dead (a Cornell link redirecting to a missing USDA page); the working copy is on nass.usda.gov under /sites/default/files/AgCensus/archive/files/. We didn't find which USDA figure the article used; NASS's annual survey counts "operations" differently from the census's "farms", which may explain it.
+
+## 30. A capacity chart with no numbers behind it (2026-12-15)
+
+USDA's Economic Research Service shows beef packers' unused plant capacity from 2005 to 2020 as a bar chart, from a 2021 Texas A&M workshop, but publishes no numbers for it, and no public source carries the series past 2020. For the Reel we measured the bars in pixels on ERS's image: the zero line at row 769 and 10% at row 242, so 52.7 pixels a point. That gives +8.1% spare capacity in 2015 and −5.8% in 2019, to the nearest tenth. The values are in `scripts/export_reel2_data.py`, marked as hand-entered.
+
+## 31. Older ranchers' share rose while their number fell (2026-12-15)
+
+"Ranchers are aging out" sounds like a count, but the census count of producers aged 65 or older on beef cattle farms barely moved: 365,067 in 2017, 361,359 in 2022. What changed was everyone else. Producers under 65 fell from 694,745 to 569,321, 18% fewer, so the 65-plus share rose from 34% to 39%. The same table also counts up to four producers per farm, so these are people, not ranches. And the obvious download path for the 2022 table returned a 404; the working copy sits under `/sites/default/files/publications/agcensus/`, a different path from the one most links use.
