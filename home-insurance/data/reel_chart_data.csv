@@ -1,0 +1,88 @@
+cards,series,x,value,unit,measure,source
+1-3,FL,2018.0,100.0,"index, 2018 = 100","Florida average homeowners premium, mortgaged homes paying through escrow, before inflation","Keys and Mulder, NBER working paper 32579, state file"
+1-3,FL,2019.0,106.0,"index, 2018 = 100","Florida average homeowners premium, mortgaged homes paying through escrow, before inflation","Keys and Mulder, NBER working paper 32579, state file"
+1-3,FL,2020.0,111.0,"index, 2018 = 100","Florida average homeowners premium, mortgaged homes paying through escrow, before inflation","Keys and Mulder, NBER working paper 32579, state file"
+1-3,FL,2021.0,119.0,"index, 2018 = 100","Florida average homeowners premium, mortgaged homes paying through escrow, before inflation","Keys and Mulder, NBER working paper 32579, state file"
+1-3,FL,2022.0,144.0,"index, 2018 = 100","Florida average homeowners premium, mortgaged homes paying through escrow, before inflation","Keys and Mulder, NBER working paper 32579, state file"
+1-3,FL,2023.0,173.0,"index, 2018 = 100","Florida average homeowners premium, mortgaged homes paying through escrow, before inflation","Keys and Mulder, NBER working paper 32579, state file"
+1-3,FL,2024.0,189.0,"index, 2018 = 100","Florida average homeowners premium, mortgaged homes paying through escrow, before inflation","Keys and Mulder, NBER working paper 32579, state file"
+1-3,FL_EXT,2024.0,189.0,"index, 2018 = 100","Florida, rough extension: growth in the Sun Sentinel's analysis of state data from 2022, applied to the index (dotted)","South Florida Sun Sentinel / Orlando Sentinel, 2026, from Florida OIR data"
+1-3,FL_EXT,2025.0,190.0,"index, 2018 = 100","Florida, rough extension: growth in the Sun Sentinel's analysis of state data from 2022, applied to the index (dotted)","South Florida Sun Sentinel / Orlando Sentinel, 2026, from Florida OIR data"
+1-3,FL_EXT,2026.0,189.0,"index, 2018 = 100","Florida, rough extension: growth in the Sun Sentinel's analysis of state data from 2022, applied to the index (dotted)","South Florida Sun Sentinel / Orlando Sentinel, 2026, from Florida OIR data"
+3,LA,2018.0,100.0,"index, 2018 = 100","Louisiana average homeowners premium, mortgaged homes paying through escrow, before inflation","Keys and Mulder, NBER working paper 32579, state file"
+3,LA,2019.0,97.0,"index, 2018 = 100","Louisiana average homeowners premium, mortgaged homes paying through escrow, before inflation","Keys and Mulder, NBER working paper 32579, state file"
+3,LA,2020.0,99.1,"index, 2018 = 100","Louisiana average homeowners premium, mortgaged homes paying through escrow, before inflation","Keys and Mulder, NBER working paper 32579, state file"
+3,LA,2021.0,103.1,"index, 2018 = 100","Louisiana average homeowners premium, mortgaged homes paying through escrow, before inflation","Keys and Mulder, NBER working paper 32579, state file"
+3,LA,2022.0,123.8,"index, 2018 = 100","Louisiana average homeowners premium, mortgaged homes paying through escrow, before inflation","Keys and Mulder, NBER working paper 32579, state file"
+3,LA,2023.0,153.7,"index, 2018 = 100","Louisiana average homeowners premium, mortgaged homes paying through escrow, before inflation","Keys and Mulder, NBER working paper 32579, state file"
+3,LA,2024.0,179.4,"index, 2018 = 100","Louisiana average homeowners premium, mortgaged homes paying through escrow, before inflation","Keys and Mulder, NBER working paper 32579, state file"
+1-3,CPI,2018.0,100.0,"index, 2018 = 100","Prices in general: CPI-U, US city average, annual average",BLS series CUUR0000SA0
+1-3,CPI,2019.0,101.8,"index, 2018 = 100","Prices in general: CPI-U, US city average, annual average",BLS series CUUR0000SA0
+1-3,CPI,2020.0,103.1,"index, 2018 = 100","Prices in general: CPI-U, US city average, annual average",BLS series CUUR0000SA0
+1-3,CPI,2021.0,107.9,"index, 2018 = 100","Prices in general: CPI-U, US city average, annual average",BLS series CUUR0000SA0
+1-3,CPI,2022.0,116.5,"index, 2018 = 100","Prices in general: CPI-U, US city average, annual average",BLS series CUUR0000SA0
+1-3,CPI,2023.0,121.3,"index, 2018 = 100","Prices in general: CPI-U, US city average, annual average",BLS series CUUR0000SA0
+1-3,CPI,2024.0,124.9,"index, 2018 = 100","Prices in general: CPI-U, US city average, annual average",BLS series CUUR0000SA0
+1-3,CPI_EXT,2024.0,124.9,"index, 2018 = 100","CPI-U, partial-year averages (2025: 11 months; 2026: January-October; dotted)",BLS series CUUR0000SA0
+1-3,CPI_EXT,2025.0,128.2,"index, 2018 = 100","CPI-U, partial-year averages (2025: 11 months; 2026: January-October; dotted)",BLS series CUUR0000SA0
+1-3,CPI_EXT,2026.0,132.5,"index, 2018 = 100","CPI-U, partial-year averages (2025: 11 months; 2026: January-October; dotted)",BLS series CUUR0000SA0
+7,PREM_10Y,1982,0.5,1992 premium = 1,Illustrative premiums for 1982-91 in units of 1992's premium (not data),"Illustration; the claim (1992 claims exceeded the previous 10 years of premiums, loss ratio 1,010%) is from FSU's 2022 Andrew report"
+7,PREM_10Y,1983,0.55,1992 premium = 1,Illustrative premiums for 1982-91 in units of 1992's premium (not data),"Illustration; the claim (1992 claims exceeded the previous 10 years of premiums, loss ratio 1,010%) is from FSU's 2022 Andrew report"
+7,PREM_10Y,1984,0.6,1992 premium = 1,Illustrative premiums for 1982-91 in units of 1992's premium (not data),"Illustration; the claim (1992 claims exceeded the previous 10 years of premiums, loss ratio 1,010%) is from FSU's 2022 Andrew report"
+7,PREM_10Y,1985,0.65,1992 premium = 1,Illustrative premiums for 1982-91 in units of 1992's premium (not data),"Illustration; the claim (1992 claims exceeded the previous 10 years of premiums, loss ratio 1,010%) is from FSU's 2022 Andrew report"
+7,PREM_10Y,1986,0.7,1992 premium = 1,Illustrative premiums for 1982-91 in units of 1992's premium (not data),"Illustration; the claim (1992 claims exceeded the previous 10 years of premiums, loss ratio 1,010%) is from FSU's 2022 Andrew report"
+7,PREM_10Y,1987,0.75,1992 premium = 1,Illustrative premiums for 1982-91 in units of 1992's premium (not data),"Illustration; the claim (1992 claims exceeded the previous 10 years of premiums, loss ratio 1,010%) is from FSU's 2022 Andrew report"
+7,PREM_10Y,1988,0.8,1992 premium = 1,Illustrative premiums for 1982-91 in units of 1992's premium (not data),"Illustration; the claim (1992 claims exceeded the previous 10 years of premiums, loss ratio 1,010%) is from FSU's 2022 Andrew report"
+7,PREM_10Y,1989,0.85,1992 premium = 1,Illustrative premiums for 1982-91 in units of 1992's premium (not data),"Illustration; the claim (1992 claims exceeded the previous 10 years of premiums, loss ratio 1,010%) is from FSU's 2022 Andrew report"
+7,PREM_10Y,1990,0.9,1992 premium = 1,Illustrative premiums for 1982-91 in units of 1992's premium (not data),"Illustration; the claim (1992 claims exceeded the previous 10 years of premiums, loss ratio 1,010%) is from FSU's 2022 Andrew report"
+7,PREM_10Y,1991,1.0,1992 premium = 1,Illustrative premiums for 1982-91 in units of 1992's premium (not data),"Illustration; the claim (1992 claims exceeded the previous 10 years of premiums, loss ratio 1,010%) is from FSU's 2022 Andrew report"
+11-12,NATIONAL,1992.0,94.0,percent,"Share of Florida's market held by national insurers, including their Florida-only subsidiaries; the measure differs by year","III 2012 (1992); OIR via Insurance Journal (2007); FORC Journal, summer 2025 (2011, 2024)"
+11-12,NATIONAL,2007.0,43.0,percent,"Share of Florida's market held by national insurers, including their Florida-only subsidiaries; the measure differs by year","III 2012 (1992); OIR via Insurance Journal (2007); FORC Journal, summer 2025 (2011, 2024)"
+11-12,NATIONAL,2011.0,32.0,percent,"Share of Florida's market held by national insurers, including their Florida-only subsidiaries; the measure differs by year","III 2012 (1992); OIR via Insurance Journal (2007); FORC Journal, summer 2025 (2011, 2024)"
+11-12,NATIONAL,2024.0,28.0,percent,"Share of Florida's market held by national insurers, including their Florida-only subsidiaries; the measure differs by year","III 2012 (1992); OIR via Insurance Journal (2007); FORC Journal, summer 2025 (2011, 2024)"
+11-12,FL_BASED,1992.0,6.0,percent,Share of Florida's market held by Florida-based insurers; the measure differs by year,"III 2012 (1992); OIR via Insurance Journal (2007); FORC Journal, summer 2025 (2011, 2024)"
+11-12,FL_BASED,2007.0,39.0,percent,Share of Florida's market held by Florida-based insurers; the measure differs by year,"III 2012 (1992); OIR via Insurance Journal (2007); FORC Journal, summer 2025 (2011, 2024)"
+11-12,FL_BASED,2011.0,45.0,percent,Share of Florida's market held by Florida-based insurers; the measure differs by year,"III 2012 (1992); OIR via Insurance Journal (2007); FORC Journal, summer 2025 (2011, 2024)"
+11-12,FL_BASED,2024.0,58.0,percent,Share of Florida's market held by Florida-based insurers; the measure differs by year,"III 2012 (1992); OIR via Insurance Journal (2007); FORC Journal, summer 2025 (2011, 2024)"
+35-36,REINS,2019.0,2.0,$ billion,Florida insurers' total reinsurance bill,"2020: AM Best for the Sun Sentinel; 2019, 2021, 2022 chained from Florida OIR's yearly changes (+54%, +28%, +52%)"
+35-36,REINS,2020.0,3.1,$ billion,Florida insurers' total reinsurance bill,"2020: AM Best for the Sun Sentinel; 2019, 2021, 2022 chained from Florida OIR's yearly changes (+54%, +28%, +52%)"
+35-36,REINS,2021.0,4.0,$ billion,Florida insurers' total reinsurance bill,"2020: AM Best for the Sun Sentinel; 2019, 2021, 2022 chained from Florida OIR's yearly changes (+54%, +28%, +52%)"
+35-36,REINS,2022.0,6.0,$ billion,Florida insurers' total reinsurance bill,"2020: AM Best for the Sun Sentinel; 2019, 2021, 2022 chained from Florida OIR's yearly changes (+54%, +28%, +52%)"
+35-36,REINS_GAP,2022.0,6.0,$ billion,"Florida insurers' reinsurance bill, 2022 to 2025 (no figure for 2023-24; dotted)",AM Best for the Sun Sentinel (2025: $8.8 billion)
+35-36,REINS_GAP,2025.0,8.8,$ billion,"Florida insurers' reinsurance bill, 2022 to 2025 (no figure for 2023-24; dotted)",AM Best for the Sun Sentinel (2025: $8.8 billion)
+36,IRMA,2018.0,2.0,$ billion,"Florida Hurricane Catastrophe Fund's estimate of its own Hurricane Irma losses, by date of the estimate",Florida Hurricane Catastrophe Fund reports and Artemis (2020)
+36,IRMA,2018.8,3.2,$ billion,"Florida Hurricane Catastrophe Fund's estimate of its own Hurricane Irma losses, by date of the estimate",Florida Hurricane Catastrophe Fund reports and Artemis (2020)
+36,IRMA,2019.0,3.75,$ billion,"Florida Hurricane Catastrophe Fund's estimate of its own Hurricane Irma losses, by date of the estimate",Florida Hurricane Catastrophe Fund reports and Artemis (2020)
+36,IRMA,2019.8,5.0,$ billion,"Florida Hurricane Catastrophe Fund's estimate of its own Hurricane Irma losses, by date of the estimate",Florida Hurricane Catastrophe Fund reports and Artemis (2020)
+36,IRMA,2020.0,6.0,$ billion,"Florida Hurricane Catastrophe Fund's estimate of its own Hurricane Irma losses, by date of the estimate",Florida Hurricane Catastrophe Fund reports and Artemis (2020)
+36,IRMA,2020.5,6.5,$ billion,"Florida Hurricane Catastrophe Fund's estimate of its own Hurricane Irma losses, by date of the estimate",Florida Hurricane Catastrophe Fund reports and Artemis (2020)
+36,IRMA,2021.0,7.3,$ billion,"Florida Hurricane Catastrophe Fund's estimate of its own Hurricane Irma losses, by date of the estimate",Florida Hurricane Catastrophe Fund reports and Artemis (2020)
+36,IRMA,2021.5,7.8,$ billion,"Florida Hurricane Catastrophe Fund's estimate of its own Hurricane Irma losses, by date of the estimate",Florida Hurricane Catastrophe Fund reports and Artemis (2020)
+38-39,CITIZENS,2017.0,0.456,millions,"Citizens Property Insurance policies in force, all lines; x is the date (Dec 31, 2022 = 2023.0)","citizensfla.com policies-in-force pages (year-end; Sept 30, 2023 peak)"
+38-39,CITIZENS,2018.0,0.44,millions,"Citizens Property Insurance policies in force, all lines; x is the date (Dec 31, 2022 = 2023.0)","citizensfla.com policies-in-force pages (year-end; Sept 30, 2023 peak)"
+38-39,CITIZENS,2019.0,0.427,millions,"Citizens Property Insurance policies in force, all lines; x is the date (Dec 31, 2022 = 2023.0)","citizensfla.com policies-in-force pages (year-end; Sept 30, 2023 peak)"
+38-39,CITIZENS,2020.0,0.442,millions,"Citizens Property Insurance policies in force, all lines; x is the date (Dec 31, 2022 = 2023.0)","citizensfla.com policies-in-force pages (year-end; Sept 30, 2023 peak)"
+38-39,CITIZENS,2021.0,0.543,millions,"Citizens Property Insurance policies in force, all lines; x is the date (Dec 31, 2022 = 2023.0)","citizensfla.com policies-in-force pages (year-end; Sept 30, 2023 peak)"
+38-39,CITIZENS,2022.0,0.759,millions,"Citizens Property Insurance policies in force, all lines; x is the date (Dec 31, 2022 = 2023.0)","citizensfla.com policies-in-force pages (year-end; Sept 30, 2023 peak)"
+38-39,CITIZENS,2023.0,1.146,millions,"Citizens Property Insurance policies in force, all lines; x is the date (Dec 31, 2022 = 2023.0)","citizensfla.com policies-in-force pages (year-end; Sept 30, 2023 peak)"
+38-39,CITIZENS,2023.75,1.408,millions,"Citizens Property Insurance policies in force, all lines; x is the date (Dec 31, 2022 = 2023.0)","citizensfla.com policies-in-force pages (year-end; Sept 30, 2023 peak)"
+41,CITIZENS_EXT,2023.75,1.408,millions,"Citizens policies in force, all lines, after the peak; x is the date","citizensfla.com year-end pages (2023-2025); Florida OIR Stability Report, July 2026, p.29 (June 5, 2026)"
+41,CITIZENS_EXT,2024.0,1.229,millions,"Citizens policies in force, all lines, after the peak; x is the date","citizensfla.com year-end pages (2023-2025); Florida OIR Stability Report, July 2026, p.29 (June 5, 2026)"
+41,CITIZENS_EXT,2025.0,0.936,millions,"Citizens policies in force, all lines, after the peak; x is the date","citizensfla.com year-end pages (2023-2025); Florida OIR Stability Report, July 2026, p.29 (June 5, 2026)"
+41,CITIZENS_EXT,2026.0,0.395,millions,"Citizens policies in force, all lines, after the peak; x is the date","citizensfla.com year-end pages (2023-2025); Florida OIR Stability Report, July 2026, p.29 (June 5, 2026)"
+41,CITIZENS_EXT,2026.43,0.293,millions,"Citizens policies in force, all lines, after the peak; x is the date","citizensfla.com year-end pages (2023-2025); Florida OIR Stability Report, July 2026, p.29 (June 5, 2026)"
+40,RE_SHARE,2019.0,28.0,percent,Reinsurance bill as a share of Florida residential written premium,Our arithmetic: the reinsurance bill above divided by NAIC's Florida residential written premium
+40,RE_SHARE,2020.0,41.0,percent,Reinsurance bill as a share of Florida residential written premium,Our arithmetic: the reinsurance bill above divided by NAIC's Florida residential written premium
+40,RE_SHARE,2021.0,45.0,percent,Reinsurance bill as a share of Florida residential written premium,Our arithmetic: the reinsurance bill above divided by NAIC's Florida residential written premium
+40,RE_SHARE,2022.0,58.0,percent,Reinsurance bill as a share of Florida residential written premium,Our arithmetic: the reinsurance bill above divided by NAIC's Florida residential written premium
+13,STORM_LAYERS,"Insurers: private reinsurance, then their own capital",12.2,$ billion,"Who pays a 1-in-50-year storm ($44.3 billion of Florida residential losses), simplified one-company version, bottom layer first","Our arithmetic from the Florida Hurricane Catastrophe Fund's PML report, February 2026, Table 1"
+13,STORM_LAYERS,State Cat Fund (part repaid by assessments),15.5,$ billion,"Who pays a 1-in-50-year storm ($44.3 billion of Florida residential losses), simplified one-company version, bottom layer first","Our arithmetic from the Florida Hurricane Catastrophe Fund's PML report, February 2026, Table 1"
+13,STORM_LAYERS,Insurers' 10% share,1.7,$ billion,"Who pays a 1-in-50-year storm ($44.3 billion of Florida residential losses), simplified one-company version, bottom layer first","Our arithmetic from the Florida Hurricane Catastrophe Fund's PML report, February 2026, Table 1"
+13,STORM_LAYERS,"Private reinsurance, then insurers' capital",14.9,$ billion,"Who pays a 1-in-50-year storm ($44.3 billion of Florida residential losses), simplified one-company version, bottom layer first","Our arithmetic from the Florida Hurricane Catastrophe Fund's PML report, February 2026, Table 1"
+37,FAILED,American Capital,Apr 2021,month of liquidation,Florida-based home insurers liquidated in 2021-22,Florida Department of Financial Services receiverships; Milliman
+37,FAILED,Gulfstream,Jul 2021,month of liquidation,Florida-based home insurers liquidated in 2021-22,Florida Department of Financial Services receiverships; Milliman
+37,FAILED,St. Johns,Feb 2022,month of liquidation,Florida-based home insurers liquidated in 2021-22,Florida Department of Financial Services receiverships; Milliman
+37,FAILED,Avatar,Mar 2022,month of liquidation,Florida-based home insurers liquidated in 2021-22,Florida Department of Financial Services receiverships; Milliman
+37,FAILED,Southern Fidelity,Jun 2022,month of liquidation,Florida-based home insurers liquidated in 2021-22,Florida Department of Financial Services receiverships; Milliman
+37,FAILED,Weston,Aug 2022,month of liquidation,Florida-based home insurers liquidated in 2021-22,Florida Department of Financial Services receiverships; Milliman
+37,FAILED,FedNat,Sep 2022,month of liquidation,Florida-based home insurers liquidated in 2021-22,Florida Department of Financial Services receiverships; Milliman
