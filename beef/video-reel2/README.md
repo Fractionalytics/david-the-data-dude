@@ -1,9 +1,9 @@
-# prices-outpacing-inflation video charts (Remotion): beef Reel 2, DDD22
+# beef video charts (Remotion): beef Reel 2, DDD22
 
 Animated card clips for DDD22, timed to the Start column of the Sheet's "Script v5" tab (read 2026-12-15). A copy of `../video/` (Reel 1, DDD21), kept separate so Reel 1's clips stay reproducible. Read `docs/video-playbook.md` section 6 first.
 
 ```bash
-cd projects/prices-outpacing-inflation/video-reel2
+cd projects/beef/video-reel2
 npm ci
 python ../scripts/export_reel2_data.py   # writes src/data.json from the project's data files
 node render-ends.mjs                     # end-NN.png: each card's end state over its speaker, to out/stills/

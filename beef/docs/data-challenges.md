@@ -1,35 +1,14 @@
-# Data challenges: prices outpacing inflation
+# Data challenges: beef
 
 The inside look: data problems hit while working, with the numbers. Newest at the bottom. Re-read this file before adding and take the next free number.
 
-## 1. The margarine headline belongs to a slice, not the published item (2026-12-06)
-Margarine is a sub-item (code SS16011). The item BLS publishes one level up, butter and margarine, rose 31.4% since December 2019, level with all items at 31.3%. Butter alone rose 20.9%; margarine alone 61.7%. The series is also noisy: its average month-to-month move is 1.82% against 0.40% for all items, and since early 2023 it has swung between +53% and +67%, so the answer moves by several points with the end month (+53.1% in May 2026, +61.7% in October 2026).
+Entries 1, 3, 4, 5, 7 and 8 are not here: they are about margarine and cigarettes, which this work started alongside.
 
 ## 2. One month is missing from every series (2026-12-06)
 October 2025 is blank in all 12 series pulled, 12 of 996 rows, with the BLS footnote "Data unavailable due to the 2025 lapse in appropriations". December-to-December comparisons are not affected. Any month-to-month figure across that gap is really a two-month change.
 
-## 3. Asked for soybean oil, got soybeans (2026-12-06)
-The first FRED file requested, PSOYBUSDM, is the price of soybeans, not soybean oil. The request called it soybean oil and the summarising reader repeated that label without checking the file's header. The tell was the size of the numbers: $335 a ton in December 2019, when soybean oil was $718. The right series is PSOILUSDM. Had it gone through, the 2022 peak would have read +85% instead of +156%. Lesson: ask for the column header and series title every time, and never put the expected answer in the question.
-
-## 4. Shelf price and factory price of margarine disagree by half (2026-12-06)
-The consumer index for margarine was 55.9% above December 2019 in August 2024. The producer price index for margarine, butter blends and butter substitutes was 22.0% above. At its peak (January 2023) the producer index was +31.9% while the consumer index was +64.2%. The producer file on FRED stops at August 2024. Whether the two cover the same products was not checked.
-
-## 5. Cigarette tax sources do not line up (2026-12-06)
-- Average state tax per pack: $1.93 (CDC, 2024), $2.06 (Campaign for Tobacco-Free Kids, September 2026), $2.02 weighted by sales (Altria, February 2026). Three sources, three definitions.
-- Altria says four states raised taxes in 2025 (Hawaii, Indiana, Maine, New Jersey). The Tobacco-Free Kids table dates Hawaii January 1, 2026 and Maine January 5, 2026: passed in 2025, in force in 2026.
-- A search summary put the Illinois increase in 2020; the table says July 1, 2019, before the window. Another summary gave Minnesota a 2026 change to $3.88; the table shows $3.04, last raised January 1, 2017.
-- The table shows only each state's latest increase, so it cannot give the total tax change since 2019. 11 states, 15.5% of packs (1,177 million of 7.6 billion), have a latest increase dated 2020 or later.
-
 ## 6. "Smallest herd since 1951" is not in the USDA report (2026-12-06)
 The USDA cattle report of January 30, 2026 gives 86.2 million head and compares it only with 2025 (86.5 million). The historical claim comes from secondary sources, which do not agree on wording: "since 1951" (NPR, in the scout), "75-year low" (Farm Bureau), and for beef cows "lowest since 1961" (Farm Bureau) against "since 1960" (Ohio State). One blog gave 86.7 million for the same count.
-
-## 7. A 294,184-character filing, read in three parts, and the wanted table still missed (2026-12-06)
-Altria's annual report had to be fetched in three 100,000-character parts. Volumes, revenue effects and margins were found in the third part. The dated list-price increases were not returned by any part, so those per-pack amounts remain from a search summary only.
-
-## 8. The re-read hit the same wall, and a PDF came back unreadable (2026-12-07)
-- Altria's filing was fetched again in 4 parts. The dated list-price increases were still not in any text returned, and several figures (shipments, the $1,680 million and $2,426 million revenue effects, the margins) came back from a summarised read, not word for word. The pricing and volume effects sum to -$746 million; the filing's net change is -$719 million.
-- The Tobacco-Free Kids tax table came back from the fetch as unreadable binary. Claude read the saved PDF's text with a script instead: 3 pages, 51 rows, and the 11 states with an increase since 2020 sum to 1,177.3 million packs.
-- Two details in the first write-up did not survive: USDA says biofuel took nearly 40% of soybean oil production (42% of domestic use), not "about 40% of use"; and the Farm Bureau's 2026 article gives no cause for the shrinking herd, where the write-up said it blamed the cattle cycle.
 
 ## 9. USDA says "since 1951" and "since 1952" about the same herd (2026-12-07)
 The January 2014 cattle report counted 87.7 million head and called it the lowest since 1951 (82.1 million). USDA later revised that count to 88.2 million, which is above 1952's 88.1 million, so its current page calls 2014 "the smallest herd size since 1952". Half a million head of revision moved the comparison year. The 2026 count, 86.2 million, is below both, so "since 1951" holds for 2026, but no USDA page read says so; it has to be worked out.

@@ -1,4 +1,4 @@
-# Prices Outpacing Inflation: beef
+# Beef
 
 US beef prices were 68% above their 2019 average in October 2026. Prices overall were 32% above. People are eating about as much beef as before, so this folder holds the data on the supply side: a shrinking cattle herd, a drought, a three-year wait for more cattle, and a closed border.
 
@@ -13,8 +13,6 @@ A follow-up [Reel](https://www.instagram.com/reel/Dg-2Wo8yxNH/) takes up the mos
 <p align="center">
   <a href="https://www.instagram.com/reel/Dg-2Wo8yxNH/"><img src="cover-reel2.jpg" alt="Beef follow-up Reel cover" width="300"></a>
 </p>
-
-Beef is the first of three price stories in this project. Cigarettes and margarine are still to come.
 
 ## The result
 
@@ -96,7 +94,7 @@ From 1980 to 2015, while the top four's share more than doubled, the margin drif
 
 - `data/`: our tables. `beef_long_run.csv` (BLS monthly prices), `beef_annual.csv` (one row per year: herd, slaughter, beef per person, price, drought), `hay_prices.csv`, `mexico_cattle_imports.csv` and `usda-cattle-trade/cattle-monthly.csv` (USDA's monthly imports by country).
 - `scripts/`: the code that built them. The BLS scripts need a free BLS API key in `BLS_API_KEY`. `beef_annual.py` reads USDA and Drought Monitor downloads that are not copied here; get them from the sources below.
-- `docs/data-challenges.md`: what went wrong with the data along the way, for all three price stories.
+- `docs/data-challenges.md`: what went wrong with the data along the way.
 - `video/`: the Remotion source for the first Reel's charts.
 - Follow-up Reel: `data/packer_spread_monthly.csv` (USDA's monthly spread in 2026 cents, with a 12-month average), `data/packer_concentration.csv`, `data/tyson_beef_segment.csv`, `data/ranch_returns_per_cow.csv`, the USDA spread files in `data/usda-meat-price-spreads/`; the scripts `packer_spread_eras.py`, `packer_concentration.py`, `ranch_returns_and_cycle.py` and `export_reel2_data.py` (which also holds the hand-entered capacity and census age figures); and `video-reel2/`, the Remotion source for its charts. `packer_concentration.py` and `ranch_returns_and_cycle.py` read USDA downloads not copied here.
 

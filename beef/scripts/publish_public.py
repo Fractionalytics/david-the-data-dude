@@ -1,7 +1,7 @@
-"""Sync everything visitors should see into the public repo (../david-the-data-dude/prices-outpacing-inflation).
+"""Sync everything visitors should see into the public repo (../david-the-data-dude/beef).
 
-    python projects/prices-outpacing-inflation/scripts/publish_public.py      (from the main checkout, after merging)
-    python projects/prices-outpacing-inflation/scripts/publish_public.py --dry-run   (list what would be copied)
+    python projects/beef/scripts/publish_public.py      (from the main checkout, after merging)
+    python projects/beef/scripts/publish_public.py --dry-run   (list what would be copied)
 
 Copies only what is ours to share, for the beef Reel (DDD21) and its follow-up on the meatpackers (DDD22):
 - README.md (from docs/public-README.md, written and fact-checked here) and the Reel cover (cover.jpg).
@@ -28,7 +28,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-PUBLIC = ROOT.parents[2] / "david-the-data-dude" / "prices-outpacing-inflation"
+PUBLIC = ROOT.parents[2] / "david-the-data-dude" / "beef"
 
 DATA = ["beef_long_run.csv", "beef_annual.csv", "hay_prices.csv", "mexico_cattle_imports.csv",
         "usda-cattle-trade/cattle-monthly.csv",

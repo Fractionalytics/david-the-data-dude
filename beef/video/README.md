@@ -1,9 +1,9 @@
-# prices-outpacing-inflation video charts (Remotion): the beef Reel, DDD21
+# beef video charts (Remotion): the beef Reel, DDD21
 
 Animated card clips for DDD21, timed to the Start column of the Sheet's "Script v4" tab (read 2026-12-08). Read `docs/video-playbook.md` section 6 first. Started as a copy of `projects/car-insurance/video/` (DDD19), whose theme David asked for.
 
 ```bash
-cd projects/prices-outpacing-inflation/video
+cd projects/beef/video
 npm install
 python ../scripts/export_chart_data.py   # writes src/data.json from the project's data files
 node render-previews.mjs                 # review stills to out/stills/ (last frame of every card, plus mid frames)
