@@ -1,7 +1,7 @@
 """Sync everything visitors should see for the coffee Reel into the public repo (../david-the-data-dude/coffee).
 
-    python projects/margarine/scripts/publish_public.py --dry-run   (list what would be copied)
-    python projects/margarine/scripts/publish_public.py             (from the main checkout, after merging)
+    python projects/coffee/scripts/publish_public.py --dry-run   (list what would be copied)
+    python projects/coffee/scripts/publish_public.py             (from the main checkout, after merging)
 
 Copies: README.md (from docs/public-README.md), cover.jpg once it exists, the three tables behind the Reel, the
 scripts that build them, the coffee entries of the data-challenges log (renumbered), and the Remotion source.

@@ -7,10 +7,10 @@
 import React from 'react';
 import {AbsoluteFill, useCurrentFrame} from 'remotion';
 import data from './data.json';
-import {C, Layer, Plate, Title} from './look';
+import {C, Layer, PH, Plate, Title} from './look';
 import {Curves, Line, Lines, MapView, SouthAmerica, Stock, T, Tariff, lin, ramp} from './charts';
 
-const tc = (s: string) => {
+export const tc = (s: string) => {
 	const p = s.split(':').map(Number);
 	const [m, ss, ff] = p.length === 3 ? p : [0, p[0], p[1]];
 	return (m * 60 + ss) * 30 + ff;
@@ -28,19 +28,19 @@ export const TOTAL = tc('1:30:06');
 export const RECORDING_END = tc('1:37:11'); // the full clip runs as long as the recording
 export const B_CARDS = new Set([1, 3, 5, 10, 12, 17, 22, 28]);
 
-const SINCE = 'Change since December 2019';
-type R1 = (f: number, dur: number) => React.ReactNode;
-const END = 1e6; // a card's end state
+export const SINCE = 'Change since December 2019';
+export type R1 = (f: number, dur: number) => React.ReactNode;
+export const END = 1e6; // a card's end state
 const R: Record<number, R1> = {};
 const hold = (c: number): R1 => () => R[c](END, TIMING[c].dur);
 
 // ---- Shelf, inflation, factory: cards 1 to 5 ----
-const shelfLine: Line = {pts: data.shelf, color: C.shelf, value: '▲54%', name: 'Shelf'};
+export const shelfLine: Line = {pts: data.shelf, color: C.shelf, value: '▲54%', name: 'Shelf'};
 const cpi: Line = {pts: data.all_items, color: C.cream, value: '▲31%', name: 'Inflation', dotted: true};
-const factory: Line = {pts: data.factory, color: C.factory, value: '▲92%', name: 'Factory'};
-const beans: Line = {pts: data.beans, color: C.beans, value: '▲105%', name: 'Beans'};
+export const factory: Line = {pts: data.factory, color: C.factory, value: '▲92%', name: 'Factory'};
+export const beans: Line = {pts: data.beans, color: C.beans, value: '▲105%', name: 'Beans'};
 
-const shelf = (draw: number, label: number, cDraw: number, cLabel: number) => (
+export const shelf = (draw: number, label: number, cDraw: number, cLabel: number) => (
 	<><Title text="Coffee Shelf Prices" sub={SINCE} /><Lines lines={[{...cpi, draw: cDraw, labelO: cLabel}, {...shelfLine, draw, labelO: label}]} max={70} ticks={[0, 20, 40, 60]} /></>
 );
 R[1] = (f) => shelf(lin(f, 4, 92), ramp(f, 88, 100), 0, 0);
@@ -52,16 +52,17 @@ R[4] = (f) => (
 R[5] = hold(4);
 
 // ---- Tariff in cents: cards 6 to 9 ----
-const tariff = (p: React.ComponentProps<typeof Tariff>) => (<><Title text="American Coffee Tariff" sub="Cents per pound of roasted coffee" /><Tariff {...p} /></>);
+export const tariff = (p: React.ComponentProps<typeof Tariff>) => (<><Title text="American Coffee Tariff" sub="Cents per pound of roasted coffee" /><Tariff {...p} /></>);
 R[6] = (f) => tariff({grow: lin(f, 2, 32)});
 R[7] = (f) => tariff({avgLine: lin(f, 26, 50), avg: ramp(f, 46, 56)}); // "averaged 44 cents"
 R[8] = (f) => tariff({avgLine: f < 12 ? 1 - ramp(f, 0, 10) : 0, avg: 1 - ramp(f, 0, 6), peak: ramp(f, 20, 34), month: ramp(f, 34, 46), peakO: ramp(f, 72, 82)}); // "at 74 cents"
 R[9] = (f) => tariff({peak: 1 - ramp(f, 24, 36), month: 1 - ramp(f, 24, 32), peakO: 1 - ramp(f, 24, 32), exempt: ramp(f, 24, 36), exemptO: ramp(f, 34, 46)}); // "got exempted"
 
 // ---- Main chart: cards 10 to 14, 28, 29. One geometry throughout, so states dissolve in place ----
-const chain = {max: 210, min: -20, ticks: [0, 50, 100, 150, 200], right: 285};
-const FAC: Line = {...factory, inline: true, dy: 8}, SHE: Line = {...shelfLine, inline: true, dy: 8}, BEA: Line = {...beans, inline: true, dy: -18};
-const value = (draw: number, label: number, t: number) => (
+export const chain = {max: 210, min: -20, ticks: [0, 50, 100, 150, 200], right: 285};
+const FAC: Line = {...factory, inline: true, dy: 8}, SHE: Line = {...shelfLine, inline: true, dy: 8};
+export const BEA: Line = {...beans, inline: true, dy: -18};
+export const value = (draw: number, label: number, t: number) => (
 	<><Title text="Coffee Value Chain" sub={SINCE} />
 		<Lines {...chain} lines={[FAC, SHE, {...BEA, draw, labelO: label, width: 8 - 3 * t}]} tariff={t}
 			over={(X, Y) => <T x={X(2026.1)} y={Y(188)} fontSize={32} fontWeight={800} opacity={ramp(t, 0.8, 1)}>Tariff on top</T>} /></>
@@ -82,9 +83,9 @@ R[14] = (f) => {
 R[15] = (f) => <><Title text="Supply and Demand" /><Curves lines={lin(f, 2, 28)} shift={ramp(f, 44, 74)} /></>;
 
 // ---- Maps: cards 16 to 23 ----
-const world = (title: string, l: number[]) => (<><MapView id="world" top={40} lit={{Brazil: l[0], Colombia: l[1], Vietnam: l[2], Indonesia: l[3]}} /><Title text={title} /></>);
+export const world = (title: string, l: number[]) => (<><MapView id="world" top={PH > 700 ? 88 : 40} lit={{Brazil: l[0], Colombia: l[1], Vietnam: l[2], Indonesia: l[3]}} /><Title text={title} /></>);
 R[16] = (f) => world('Major Coffee-Growing Regions', [18, 36, 54, 72].map((a) => ramp(f, a, a + 14)));
-const south = (p: React.ComponentProps<typeof SouthAmerica>) => <><SouthAmerica {...p} /><Title text="South America" /></>;
+export const south = (p: React.ComponentProps<typeof SouthAmerica>) => <><SouthAmerica {...p} /><Title text="South America" /></>;
 R[17] = (f) => south({brazil: ramp(f, 6, 18), states: 0});
 R[18] = (f) => south({brazil: 1, states: ramp(f, 8, 24)}); // "arabica region"
 R[19] = hold(18);
@@ -94,7 +95,7 @@ R[22] = () => world('South America, Asia', [1, 1, 1, 1]);
 R[23] = hold(22);
 
 // ---- Stockpiles: cards 26, 27, 30 ----
-const stock = (p: React.ComponentProps<typeof Stock>) => (<><Title text="Coffee Stockpiles" sub="Weeks of world coffee use, by crop year" /><Stock {...p} /></>);
+export const stock = (p: React.ComponentProps<typeof Stock>) => (<><Title text="Coffee Stockpiles" sub="Weeks of world coffee use, by crop year" /><Stock {...p} /></>);
 R[26] = (f) => stock({grow: (i) => ramp(f, 6 + i * 9, 26 + i * 9)});
 // "so many temporary supply shocks in succession": 2022 to 2026 light one at a time.
 R[27] = (f) => stock({lit: (i) => Math.max(1 - ramp(f, 4, 14), i >= 2 ? ramp(f, 30 + (i - 2) * 20, 42 + (i - 2) * 20) : 0)});
@@ -106,8 +107,9 @@ R[28] = (f) => {
 	return <><Title text="Coffee Value Chain" sub={SINCE} /><Lines {...chain} lines={[{...factory, value: undefined, dim: d, dy: 8}, {...beans, value: undefined, dim: d, dy: -14}, shelfLine]} /></>;
 };
 const top = (p: number[][]) => p.reduce((a, b) => (b[1] > a[1] ? b : a));
-R[29] = (f) => {
-	const b = ramp(f, 36, 48), bDrop = lin(f, 60, 84), s = ramp(f, 116, 126), sDrop = lin(f, 130, 146);
+// b/s: ring on the peak, Drop: the fall drawn, Hide: the old label goes, On: the new one comes.
+type Drops = {b: number; bDrop: number; bHide: number; bOn: number; s: number; sDrop: number; sHide: number; sOn: number};
+export const drops = ({b, bDrop, bHide, bOn, s, sDrop, sHide, sOn}: Drops) => {
 	const fall = (pts: number[][], ring: number, drop: number) => (X: (t: number) => number, Y: (v: number) => number) => {
 		const [t, v] = top(pts), [t1, v1] = pts[pts.length - 1];
 		return ring > 0 && (
@@ -118,14 +120,13 @@ R[29] = (f) => {
 			</g>
 		);
 	};
-	const bOn = ramp(f, 80, 92), sOn = ramp(f, 142, 154);
 	return (
 		<><Title text="Coffee Value Chain" sub={SINCE} />
 			<Lines {...chain}
 				lines={[
 					{...factory, value: undefined, name: undefined, dim: 1},
-					{...beans, value: undefined, dim: 1 - b, dy: -14, labelO: 1 - ramp(f, 72, 80)},
-					{...shelfLine, labelO: 1 - ramp(f, 134, 142)},
+					{...beans, value: undefined, dim: 1 - b, dy: -14, labelO: 1 - bHide},
+					{...shelfLine, labelO: 1 - sHide},
 				]}
 				over={(X, Y) => (
 					<>
@@ -137,6 +138,7 @@ R[29] = (f) => {
 			/></>
 	);
 };
+R[29] = (f) => drops({b: ramp(f, 36, 48), bDrop: lin(f, 60, 84), bHide: ramp(f, 72, 80), bOn: ramp(f, 80, 92), s: ramp(f, 116, 126), sDrop: lin(f, 130, 146), sHide: ramp(f, 134, 142), sOn: ramp(f, 142, 154)});
 
 export const CARDS = Object.keys(R).map(Number);
 const PREV: Record<number, number | undefined> = {};

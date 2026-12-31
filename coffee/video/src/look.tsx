@@ -5,9 +5,18 @@
 import React from 'react';
 import {barlow, inter} from '@kit/fonts';
 
-export const PANEL = {left: 120, right: 960, top: 240, bottom: 900};
+// Take 3 (tab "Script v4 - alt", REMOTION_TAKE=3), measured on David's still (public/take3-still.png, 2026-12-30):
+// head top y 1050, so his 60px caption band is y 990-1050, over the bricks. Everything above y 990 is a solid
+// teal, opposite the bricks' orange (hue 15-27) on the color wheel, with the dark panel on it.
+export const TAKE3 = {bg: '#2F6B6A', bottom: 990, caption: {top: 990, bottom: 1050}};
+// Take 2 (tab "Script v3", REMOTION_TAKE=2), measured on public/take2-a.png and take2-b.png (2026-12-30): the
+// highest point is B's hat button, y 990 (A's hair 995), so captions get y 930-990 and the cream ends at 930.
+export const TAKE2 = {bg: '#E8D9BF', bottom: 930, caption: {top: 930, bottom: 990}};
+const TAKE = process.env.REMOTION_TAKE;
+// Takes 2 and 3 leave the same 38px of background under the panel.
+export const PANEL = {left: 120, right: 960, top: 240, bottom: TAKE === '3' ? 952 : TAKE === '2' ? 892 : 900};
 export const PW = PANEL.right - PANEL.left; // 840
-export const PH = PANEL.bottom - PANEL.top; // 660
+export const PH = PANEL.bottom - PANEL.top; // 660 (Take 3: 712, Take 2: 652)
 export const CAPTION = {top: 1570, bottom: 1650};
 
 // Dark roast: darker than Breaking Bad's espresso (#33261F). Shelf = David's gold mug, beans = ripe

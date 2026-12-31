@@ -28,9 +28,9 @@ const Svg: React.FC<{children: React.ReactNode}> = ({children}) => (
 
 export type Line = {pts: Pt[]; color: string; value?: string; name?: string; dotted?: boolean; dy?: number; dim?: number; draw?: number; labelO?: number; width?: number; inline?: boolean};
 export const Lines: React.FC<{
-	lines: Line[]; max: number; min?: number; ticks: number[]; top?: number; right?: number; tariff?: number; tariffO?: number;
+	lines: Line[]; max: number; min?: number; ticks: number[]; top?: number; right?: number; tariff?: number; tariffO?: number; yLabels?: boolean;
 	over?: (X: (t: number) => number, Y: (v: number) => number) => React.ReactNode;
-}> = ({lines, max, min = 0, ticks, top = 150, right = 210, tariff = 0, tariffO = 1, over}) => {
+}> = ({lines, max, min = 0, ticks, top = 150, right = 210, tariff = 0, tariffO = 1, yLabels = true, over}) => {
 	const x0 = 118, x1 = PW - right, yBot = PH - 66;
 	const X = (t: number) => x0 + ((t - 2019.95) / (2026.95 - 2019.95)) * (x1 - x0);
 	const Y = (v: number) => yBot - ((v - min) / (max - min)) * (yBot - top);
@@ -46,7 +46,7 @@ export const Lines: React.FC<{
 			{ticks.map((v) => (
 				<g key={v}>
 					<line x1={x0} x2={x1} y1={Y(v)} y2={Y(v)} stroke={v === 0 ? C.muted : C.grid} strokeWidth={v === 0 ? 3 : 2} />
-					<T x={x0 - 12} y={Y(v) + 9} fontSize={26} textAnchor="end" fill={C.muted}>{v > 0 ? `+${v}%` : `${v}%`}</T>
+					{yLabels && <T x={x0 - 12} y={Y(v) + 9} fontSize={26} textAnchor="end" fill={C.muted}>{v > 0 ? `+${v}%` : `${v}%`}</T>}
 				</g>
 			))}
 			{[2020, 2021, 2022, 2023, 2024, 2025, 2026].map((y) => (
@@ -163,6 +163,10 @@ export const Curves: React.FC<{lines: number; shift: number}> = ({lines, shift})
 	);
 };
 
+// The regional maps are 540 tall; on a taller panel they grow from the bottom edge to reach the title (1 at 660).
+const GROW = (PH - 120) / 540;
+const grown = `translate(${(PW / 2) * (1 - GROW)} ${PH * (1 - GROW)}) scale(${GROW})`;
+
 type MapData = {w: number; h: number; land: string[]; lit: Record<string, string>; regions: string[]; labels: [string, number, number][]};
 // `lit`: 0 to 1 per country.
 export const MapView: React.FC<{id: 'world' | 'asia'; top?: number; lit?: Record<string, number>}> = ({id, top = PH - 540, lit = {}}) => {
@@ -171,7 +175,7 @@ export const MapView: React.FC<{id: 'world' | 'asia'; top?: number; lit?: Record
 	return (
 		<Svg>
 			{!small && <clipPath id={`c-${id}`}><rect x={0} y={top} width={PW} height={PH - top} /></clipPath>}
-			<g clipPath={small ? undefined : `url(#c-${id})`}>
+			<g transform={small ? undefined : grown} clipPath={small ? undefined : `url(#c-${id})`}>
 				<g transform={`translate(0 ${top})`}>
 					{m.land.map((d, i) => <path key={i} d={d} fill={C.land} stroke={C.plate} strokeWidth={small ? 1 : 2} />)}
 					{Object.entries(m.lit).map(([n, d]) => <path key={n} d={d} fill={tint(lit[n] ?? 1, C.land, C.beans)} stroke={C.plate} strokeWidth={small ? 1 : 2} />)}
@@ -198,7 +202,7 @@ export const SouthAmerica: React.FC<{brazil: number; states: number; zoom?: numb
 	return (
 		<Svg>
 			<clipPath id="south"><rect x={0} y={top} width={PW} height={540} /></clipPath>
-			<g clipPath="url(#south)">
+			<g transform={grown} clipPath="url(#south)">
 				<g transform={`translate(${PW / 2 - mx * k} ${top + 270 - my * k}) scale(${k})`}>
 					{m.land.map((d, i) => <path key={i} d={d} fill={C.land} stroke={C.plate} strokeWidth={sw} />)}
 					<path d={m.lit.Brazil} fill={tint(brazil, C.land, TAN)} stroke={C.plate} strokeWidth={sw} />

@@ -28,8 +28,10 @@ const outDir = (args.find((a) => a.startsWith('--out=')) ?? '--out=out/cards').s
 const noFull = args.includes('--no-full');
 const asked = args.filter((a) => !a.startsWith('--'));
 
+// REMOTION_TAKE=2 or 3 in the shell picks that take's set (src/cards-take2.tsx, cards-take3.tsx); the render calls need it passed on.
+const envVariables = process.env.REMOTION_TAKE ? {REMOTION_TAKE: process.env.REMOTION_TAKE} : {};
 const serveUrl = await bundle({entryPoint: path.resolve('src/index.ts'), webpackOverride});
-const comps = await getCompositions(serveUrl);
+const comps = await getCompositions(serveUrl, {envVariables});
 const cardIds = comps.map((c) => c.id).filter((id) => /^card-\d+$/.test(id));
 const want = asked.length ? asked.map((a) => (a === 'preview' ? 'full-preview' : a)) : [...cardIds, 'full', 'full-preview'].filter((id) => comps.some((c) => c.id === id) && !(noFull && id === 'full'));
 // David always wants the full clip (docs/video-playbook.md, Rendering), so a project without one is an error.
@@ -44,10 +46,10 @@ for (const id of want) {
 	const composition = comps.find((c) => c.id === id);
 	const t0 = Date.now();
 	if (id === 'full-preview') {
-		await renderMedia({composition, serveUrl, codec: 'h264', outputLocation: `${outDir}/${id}.mp4`});
+		await renderMedia({envVariables, composition, serveUrl, codec: 'h264', outputLocation: `${outDir}/${id}.mp4`});
 	} else {
 		await renderMedia({
-			composition, serveUrl, codec: 'prores', proResProfile: '4444', pixelFormat: 'yuva444p10le', imageFormat: 'png',
+			envVariables, composition, serveUrl, codec: 'prores', proResProfile: '4444', pixelFormat: 'yuva444p10le', imageFormat: 'png',
 			outputLocation: `${outDir}/${id}.mov`,
 		});
 	}

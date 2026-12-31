@@ -2,11 +2,12 @@
 
 From December 2019 to November 2026, coffee on the shelf rose 54% while prices overall rose 31%. This folder holds the data behind the Reel: what each link in the chain charges, what the tariff really added, and why the beans themselves got so expensive.
 
-This folder is the behind-the-scenes companion to David the Data Dude's [Instagram Reel](REEL-LINK-TBD).
+This folder is the behind-the-scenes companion to David the Data Dude's [Instagram Reel](https://www.instagram.com/reel/DhmLsQzN4fP/).
 
-<!-- cover.jpg goes here (width 300, linked to the Reel) once it exists -->
 <p align="center">
-  <b>▶ <a href="REEL-LINK-TBD">Watch the Reel on Instagram</a></b>
+  <a href="https://www.instagram.com/reel/DhmLsQzN4fP/"><img src="cover.jpg" alt="Coffee Reel cover" width="300"></a>
+  <br>
+  <b>▶ <a href="https://www.instagram.com/reel/DhmLsQzN4fP/">Watch the Reel on Instagram</a></b>
 </p>
 
 ## What the numbers measure
@@ -60,7 +61,7 @@ Brazil grows 40% to 49% of the world's arabica, depending on the year. Its arabi
 
 ## What's here
 
-- `data/coffee_value_chain.csv`: percent change since December 2019, by month, for shelf, all items, factory and beans. `tariff_points` is the tariff as a percentage of the December 2019 bean price, stacked on the bean line in the Reel.
+- `data/coffee_value_chain.csv`: percent change since December 2019, by month, for shelf, all items, factory and beans. `tariff_points` is the tariff as a percentage of the December 2019 bean price; the Reel shows the tariff on its own, in cents per pound.
 - `data/coffee_tariffs_monthly.csv`: imports, duty and import cost by month since 2018. Every price in it is in dollars per roasted pound. `benchmark` is the world bean price and `shelf` is BLS's average price for ground coffee, which isn't the measure behind the 54%.
 - `data/coffee_stockpiles.csv`: world stocks and consumption in millions of 60-kg bags, and weeks of use, by crop year. The Reel labels each crop year by its second half ('26 is 2025/26).
 - `scripts/`: the pipeline. `fetch_*.py` download the data (BLS and Census need free API keys); `coffee_test.py`, `coffee_tariffs.py` and `chart_coffee_build.py` build the tables; `export_video_data.py` writes the numbers and maps the Reel draws. The raw downloads aren't included, and neither is the wider table of food prices that `chart_coffee_build.py` reads the factory series from (BLS series WPU026301).
